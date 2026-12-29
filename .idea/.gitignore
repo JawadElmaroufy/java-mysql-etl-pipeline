@@ -1,0 +1,10 @@
+# Default ignored files
+/../../ETL_Sales_Pipeline./.idea/shelf/
+/../../ETL_Sales_Pipeline./.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../ETL_Sales_Pipeline./.idea/httpRequests/
+# Ignored default folder with query files
+/../../ETL_Sales_Pipeline./.idea/queries/
+# Datasource local storage ignored files
+/../../ETL_Sales_Pipeline./.idea/dataSources/
+/../../ETL_Sales_Pipeline./.idea/dataSources.local.xml
